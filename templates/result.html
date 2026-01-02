@@ -1,0 +1,20 @@
+{% extends 'base.html'%}
+{% block content %}
+<section class="main-section">
+    <h1 class="main-header">Text Analyser</h1>
+    <h3 class="result-text">Total number of words: {{word_count}}</h3>
+    <h3 class="result-text">Number of characters: {{number_of_chars}}</h3>
+    <h3 class="result-text">The most frequent: {{max_word}}</h3>
+    <h3 class="result-text">The word variety(lexical density): {{lexical_density}}%</h3>
+    <table>
+        <tr class="table-header">
+            <th>WORD</th>
+            <th>WORD COUNT</th>
+        </tr>
+        <tr class="table-data">
+            <td>hi</td>
+            <td>1</td>
+        </tr>
+    </table>
+</section>
+{% endblock %}
